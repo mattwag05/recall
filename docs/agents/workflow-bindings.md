@@ -5,7 +5,7 @@ Follow the core loop at `~/.agents/core/LOOP.md` (source: [mw-plugins `core/`](h
 - Default branch: `main`. Fetch and verify its ref before creating a worktree; preserve the current branch and existing worktrees.
 - Canonical remote: `origin`, Forgejo `matthewwagner/recall`.
 - Issue tracker: Beads. Read `docs/agents/issue-tracker.md`.
-- Verification: npm test; npm run lint; npx tsc --noEmit; npm run build. Each must succeed before automated publication, even if native CI marks a check non-blocking.
+- Verification: `./verify` after `npm ci`. It runs npm test; npm run lint; npx tsc --noEmit; npm run build; and a secret scan. Each must succeed before automated publication, even if native CI marks a check non-blocking.
 - Durable documentation: README.md; docs/
 
 Read the core skill the task needs (`~/.agents/skills/<name>/SKILL.md`). Apply `unslop` to authored prose and use `closeout` to finish. Preserve existing secret checks. Missing tools or unavailable verification are open gates, not successful checks.
