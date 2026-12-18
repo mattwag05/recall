@@ -1,6 +1,6 @@
 # Workflow bindings
 
-Follow the core loop at `~/.agents/core/LOOP.md` (source: [mw-plugins `core/`](https://forgejo.tail6e035b.ts.net/matthewwagner/mw-plugins/src/branch/main/core)), installed by `scripts/sync_skills.py`.
+Follow the core loop in `~/.agents/core/AGENTS.md` (source: [mw-plugins `core/`](https://forgejo.tail6e035b.ts.net/matthewwagner/mw-plugins/src/branch/main/core)), installed by `scripts/sync_skills.py`.
 
 - Default branch: `main`. Fetch and verify its ref before creating a worktree; preserve the current branch and existing worktrees.
 - Canonical remote: `origin`, Forgejo `matthewwagner/recall`.
