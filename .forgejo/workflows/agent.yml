@@ -75,7 +75,7 @@ jobs:
           tar -xzf "$TMP/gitleaks.tar.gz" -C "$TMP" gitleaks
           "$TMP/gitleaks" git --no-banner --redact .
   agent:
-    if: github.event.label.name == 'agent:queued' || github.event.label.name == 'agent:ready' || github.event.label.name == 'agent:approved' || (github.event_name == 'pull_request' && github.event.pull_request.merged == true)
+    if: github.event.label.name == 'agent:queued' || github.event.label.name == 'agent:ready' || github.event.label.name == 'agent:approved' || (github.event_name == 'pull_request' && github.event.pull_request.merged == true && startsWith(github.event.pull_request.head.ref, 'agent/issue-'))
     runs-on: docker
     container:
       image: homelab/forgejo-agent:2026-11-15
