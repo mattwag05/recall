@@ -70,6 +70,6 @@ jobs:
           NOTIFY_RUN_NUMBER: ${{ github.run_number }}
         run: |
           printf 'header = "Authorization: Bearer %s"\n' "$NTFY_TOKEN" | curl -fsS --connect-timeout 5 --max-time 15 --config - \
-            -H "CI failure - $NOTIFY_REPOSITORY" \
+            -H "Title: CI failure - $NOTIFY_REPOSITORY" \
             -d "TypeScript CI failed on $NOTIFY_REF_NAME (run $NOTIFY_RUN_NUMBER)." \
             "$NTFY_URL"
